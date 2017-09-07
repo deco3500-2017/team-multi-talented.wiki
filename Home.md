@@ -1,6 +1,6 @@
-Welcome to the team-multi-talented wiki!
+# Welcome to the team-multi-talented wiki!
 
-#Our target audiences:
+## Our target audiences:
 Our targeted audiences are students who went oversea study in a foreign country.
 Based on research the numbers of international students are increasing as time past, and also they are becoming an important part of Australia's educational sector. International students in Australia rise 11% more in 2016 compared with 2015[1]. The higher education sector had the largest share of Australia's international students, with 43 per cent.[2]
 
