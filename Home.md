@@ -5,9 +5,7 @@
 Based on research the numbers of international students are increasing as time passed.Which means they are becoming an important part of Australia's society. International students in Australia rise 11% more in 2016 compared with 2015[1]. The higher education sector had the largest share of Australia's international students, with 43 per cent.[2]<br>
 Based on the survey[3] most of the international student are facing the following problem:
 + Feeling like an outsider
-  - 
-+ Language barrier
-- Even with English speaker e.g. Are you going to the servo this arvo? translates to ‘Are you going to fill the car with fuel this afternoon?’
++ Language barrier (Even with English speaker e.g. Are you going to the servo this arvo? translates to ‘Are you going to fill the car with fuel this afternoon?’)
 + Currency differences
 + Being far from your support network
 + Coping with cultural misunderstandings
