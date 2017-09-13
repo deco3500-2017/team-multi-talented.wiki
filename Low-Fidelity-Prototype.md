@@ -1,12 +1,17 @@
-1. Splash Screen
-![](https://imgur.com/SZkPATz)
-2. Register
-![](https://imgur.com/OZscBU9)
-3. Login
-https://imgur.com/oAmpWKv
-4. Home
-https://imgur.com/CsX1IX5
-5. Home - Add new listing
-https://imgur.com/R9ty075
-6. Home - Choose one category
-https://imgur.com/981H3PZ
+# 1.  Splash Screen<br>
+![Splash Screen](http://imgur.com/SZkPATz.png)
+
+# 2. Register <br>
+![](https://imgur.com/OZscBU9.png)
+
+# 3. Login<br>
+![](https://imgur.com/oAmpWKv.png)
+
+# 4. Home<br>
+![](https://imgur.com/CsX1IX5.png)
+
+# 5. Home - Add new listing<br>
+![](https://imgur.com/R9ty075.png)
+
+# 6. Home - Choose one category<br>
+![](https://imgur.com/981H3PZ.png)
