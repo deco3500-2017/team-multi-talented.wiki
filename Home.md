@@ -13,7 +13,7 @@ Based on the survey[3] the top 5 problems the international student are facing i
 ![Survey Result](https://imgur.com/7gZVqsK)
 
 **How can our app help international students overcome those problems?**
-By using our app users can meet local students or international students who have common interests or hobby, which means the user can practice their communication skill with the locals and being friends with people whom are from their country and talks the same language. From meeting up locals users can overcome the language barrier problem. From meeting up people from the same country users can overcome their homesickness problem since people will get less homesick while they talk to people within the same language. From meeting up people from the same country who have been in Australia for several years will overcome their problem - feel like an outsider, since they been in Australia for ages they will have understood some Aussie jokes and the way Aussie talks, and due to they also talk in the same language they can explain it well to the users.
+By using our app users can meet local students or international students who have common interests or hobby, which means the user can practice their communication skill with the locals and being friends with people whom are from their country and talks the same language. From meeting up locals users can overcome the language barrier problem. From meeting up people from the same country users can overcome their homesickness problem since people will get less homesick while they make really good friends from their home country. From meeting up people from the same country who have been in Australia for several years will overcome their problem - feel like an outsider, since they been in Australia for ages they will have understood some Aussie jokes and the way Aussie talks, and due to they also talk in the same language they can explain it well to the users.
 
 
 
@@ -23,3 +23,4 @@ https://internationaleducation.gov.au/research/international-student-data/pages/
 http://www.abc.net.au/news/2017-02-22/record-number-of-international-students-in-australia-in-2016/8291284 [2]<br>
 https://goo.gl/forms/ROo6nnJzcV7Kyh6P2 [3]<br>
 https://www.topuniversities.com/blog/top-5-challenges-studying-abroad [4]<br>
+https://www.gooverseas.com/blog/ways-reduce-homesickness-abroad<br>
