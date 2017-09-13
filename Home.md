@@ -10,7 +10,7 @@ Based on the survey[3] the top 5 problems the international student are facing i
 4. Feel like an outsider
 5. Making friends
 
-![Survey Result](https://imgur.com/7gZVqsK)
+![Survey Result](https://imgur.com/7gZVqsK.png)
 
 **How can our app help international students overcome those problems?**<br>
 By using our app users can meet local students or international students who have common interests or hobby, which means the user can practice their communication skill with the locals and being friends with people whom are from their country and talks the same language. From meeting up locals users can overcome the language barrier problem. From meeting up people from the same country users can overcome their homesickness problem since people will get less homesick while they make really good friends from their home country. From meeting up people from the same country who have been in Australia for several years will overcome their problem - feel like an outsider, since they been in Australia for ages they will have understood some Aussie jokes and the way Aussie talks, and due to they also talk in the same language they can explain it well to the users.
