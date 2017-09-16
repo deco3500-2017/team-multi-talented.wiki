@@ -1,6 +1,6 @@
 CultureConnect will be developed using web-based scripting languages, development tools and techniques.
 
-**Scripting Languages to use:**
+**Scripting languages to use:**
 
 **CLIENT-SIDE:**
 * HyperText Markup language (HTML)
