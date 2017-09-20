@@ -11,10 +11,10 @@ These low-fidelity prototypes were created using Balsamiq to test the concept, f
 ![](https://imgur.com/oAmpWKv.png)
 
 ## 4. Home<br>
-![](https://imgur.com/CsX1IX5.png)
+![](https://i.imgur.com/yNfWNbF.png)
 
 ## 5. Home - Choose one category<br>
-![](https://imgur.com/981H3PZ.png)
+![](https://i.imgur.com/8g5QWFQ.png)
 
 ## 6. Home - Add new listing<br>
 ![](https://imgur.com/R9ty075.png)
