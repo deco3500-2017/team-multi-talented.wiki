@@ -1,0 +1,1 @@
+To ensure consistent project management and collaboration between team members, a Trello board has been set up. This board can be viewed [here](https://trello.com/b/CeRxugZ5/deco3500-culture-connect). 
