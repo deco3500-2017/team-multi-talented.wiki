@@ -1,6 +1,6 @@
 ***
 ### The Team 
-- [Team](Team)
+- [Team Details](Team-Details)
 
 ### Requirements Gathering 
 - [User Demographic Survey](User-Demographic-Survey)
