@@ -2,10 +2,10 @@ This research is related to analyse that for new international students, what ty
 
 ***
 **Some abbreviations will be mentioned in the next content:**
-*ELIS – Everyday life information seeking*
-*LIB – Local information behaviour*
-*Time 1 – first year in the host country*
-*Time 2 – second year in the host country*
+* ELIS – Everyday life information seeking
+* LIB – Local information behaviour
+* Time 1 – first year in the host country
+* Time 2 – second year in the host country
 
 ***
 As international students, the list of most common requirements for those who are newcomers in a host country:
@@ -22,19 +22,19 @@ To develop their general living adjustment to new environments
 More specifically, referring to Chi Young Oh & Brian S. Butler’s research about
 International newcomer students’ needs, which include various types of local information and their information seeking behaviours during adjustment to new environments. These could be summarized below:
 
-**Type of information for seeking: **
-*Housing*
-*Grocery store* 
-*Retail store* 
-*Café/Restaurant* 
-*Health related* 
-*School related* 
-*Banks/ATMs* 
-*Transportation* 
-*Routes/Streets* 
-*Leisure/exercise* 
-*Entertainment* 
-*Event/festivals*
+**Type of information for seeking:**
+* Housing
+* Grocery store
+* Retail store
+* Café/Restaurant 
+* Health related
+* School related
+* Banks/ATMs
+* Transportation
+* Routes/Streets
+* Leisure/exercise
+* Entertainment
+* Event/festivals
 
 In Time 1, Housing and Banks/ATMs were two types of significant information for international student to seek. In Time 2, those two types of information were less important and entertainment related information became more popular to seek.
 
