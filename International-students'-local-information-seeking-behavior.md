@@ -50,9 +50,11 @@ Additionally, including paper maps, offline media, wandering around by students 
 Both male and female less cared about information of housing and banks in Time 2, and searching of entertainment-related place was increased significantly.
 
 **Male**
+
 For information source use, fellow co-national students and senior co-national students decreased obviously. Use of fellow other national students increased significantly.
 
 **Female**
+
 The using frequency of 5 types of information sources decreased in Time 2. No one specific type of information sources was used more frequently compared with Time 1. 
 
 ***
