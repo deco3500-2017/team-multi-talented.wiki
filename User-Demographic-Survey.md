@@ -71,12 +71,28 @@ _Total number of questions == 11_
 
 * Question 7
   * How often do you use social media services?
+    * Range: 1 (never) - 5 (all the time)
 
 * Question 8
   * What device do you use social media on the most?
+    * SmartPhone
+    * Tablet
+    * Home Computer
+    * Personal Laptop
+    * Work Laptop/Computer
 
 * Question 9
   * Where would you use CultureConnect the most?
+    * At Home
+    * In Transit
+    * School or University
+    * Work
+    * Public
 
 * Question 10
   * What social media services do you have an account with?
+    * Facebook
+    * Twitter
+    * LinkedIn
+    * Whatsapp
+    * Instagram
