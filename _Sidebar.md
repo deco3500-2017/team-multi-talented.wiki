@@ -37,7 +37,7 @@
 - [Meeting 18/10/2017](Meeting-18-10-17)
 - [Progress](Progress)
 - [Contributions](Contributions)
-- [User Testing](User-Testing)
+- [User Testing](User-Testing-II)
 
 ### Promotional Materials
 - [Poster](Poster)
