@@ -27,6 +27,7 @@
 `02/10/2017 - 15/10/2017`
 - [Meeting 11/10/2017](Meeting-11-10-17)
 - [Progress](Progress)
+- [Contributions](Contributions)
 - [User Testing](User-Testing)
 
 ### Sprint 3 
