@@ -50,6 +50,14 @@ Participants were asked if there were any questions that they would like to ask.
 Raw Data and Results can be viewed [here](https://docs.google.com/document/d/1PkRdMQzfKQKOJmPBgf7E3F5TseXCiPkp3re7J_xa5OY/edit?usp=sharing)
 
 ## Evaluation
-* 
+The raw data from the user testing was collected, reviewed and analyzed. These evaluations found that:
+* 60% of the participants were confused as to why they had to sign in upon viewing the channels in the 'Institution' community. However, after reading the heading 'Sign in for a more personalized experience tailored to your institution.', they understood the purpose of signing in. They also thought that the customized institution feature made their experience in using the prototype feel more personalized. 
+* 100% of the participants chose to view channels in the 'Insights' and 'Events' community. 
+* 100% of the users liked the concept of CultureConnect and understood the purpose of it. 
+* 100% of the users would like to add their own channels in the default communities. 
+
 
 ## Final Decisions 
+Based on the results from Sprint 2's user testing session, improvements and additions for the next sprint are as follows:
+* Indicate that users have to be signed in for a more personalized experience tailored to their institution on the home/community page.
+* Enable users to add their own channel in the default communities. 
