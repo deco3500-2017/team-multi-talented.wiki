@@ -5,6 +5,8 @@ The purpose of this session is to help us understand how users utilize our syste
 
 The form of this prototype will be through our [website zone](cultureconnect.uqcloud.net). 
 
+Date: 15/10/2017
+
 ## Participants (Users)
 Five participants were selected for this user testing session. 
 
