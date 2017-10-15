@@ -21,7 +21,7 @@
 
 ### Sprint 1 
 `24/09/2017 - 01/10/2017`
-- [Meeting 27-09-17](Meeting 27-09-17)
+- [Meeting 27/09/17](Meeting-11-10-17)
 - [Progress](Progress)
 - [Contributions](Contributions)
 
