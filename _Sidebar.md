@@ -13,11 +13,13 @@
 - [International Student Survey](International-Student-Survey)
 - [Low-Fidelity Prototype](Low-Fidelity-Prototype)
 - [Usability Testing and Findings](Usability-Testing-&-Findings)
+- [Contributions](Contributions)
 
 ### Decisions and Task Divisions 
 `18/09/2017 - 22/09/2017`
 - [Technical Aspects and Requirements](Technical-Aspects-and-Requirements)
 - [Trello Board](Trello-Board)
+- [Contributions](Contributions)
 
 ### Sprint 1 
 `24/09/2017 - 01/10/2017`
