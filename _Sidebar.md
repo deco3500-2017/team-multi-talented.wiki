@@ -13,32 +13,32 @@
 - [International Student Survey](International-Student-Survey)
 - [Low-Fidelity Prototype](Low-Fidelity-Prototype)
 - [Usability Testing and Findings](Usability-Testing-&-Findings)
-- [Contributions](Contributions)
+- [Contributions](Contributions-II)
 
 ### Decisions and Task Divisions 
 `18/09/2017 - 22/09/2017`
 - [Technical Aspects and Requirements](Technical-Aspects-and-Requirements)
 - [Trello Board](Trello-Board)
-- [Contributions](Contributions)
+- [Contributions](Contributions-III)
 
 ### Sprint 1 
 `24/09/2017 - 01/10/2017`
 - [Meeting 27/09/17](Meeting-11-10-17)
 - [Progress](Progress)
-- [Contributions](Contributions)
+- [Contributions](Contributions-IV)
 
 ### Sprint 2
 `02/10/2017 - 15/10/2017`
 - [Meeting 11/10/2017](Meeting-11-10-17)
 - [Progress](Progress)
-- [Contributions](Contributions)
+- [Contributions](Contributions-V)
 - [User Testing](User-Testing)
 
 ### Sprint 3 
 `16/10/2017 - 27/10/2017`
 - [Meeting 18/10/2017](Meeting-18-10-17)
 - [Progress](Progress)
-- [Contributions](Contributions)
+- [Contributions](Contributions-VI)
 - [User Testing](User-Testing-II)
 
 ### Promotional Materials
