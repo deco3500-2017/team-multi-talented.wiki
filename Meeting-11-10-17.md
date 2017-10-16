@@ -1,4 +1,5 @@
 ### Meeting Notes 
+* Everyone was present.
 * Aisha has created the communities page and reiterated the home page. Content for communities and channels in it has also been added. By this week, the chat feature in channels has to be implemented. 
 * Liam and Vincent will be working on the Register page.
 * They will also create '**login users**' - this is to show different simulations based on different user preferences/settings, such as the institution they have enrolled to and joined channels. 
