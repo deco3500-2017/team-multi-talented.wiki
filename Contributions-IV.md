@@ -21,7 +21,7 @@
 
 ### Next Sprint:
 
-## Chung Yu Pan (Vincent)
+## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
 Coding:
 * To simulate mobile app fixed position of menu on bottom and fixed title on top(e402eccecc12a843994d7dfa124f05f1aa36a036)
