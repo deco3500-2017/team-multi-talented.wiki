@@ -23,7 +23,11 @@
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
 Coding:
-* Added Forgot password function, username: admin password:0000, update links, remove unnecessary buttons and links, added john's personal communities page, clean up most of the pages(281e360ea0ba229ce4cd7c1005c41ecaf03c06da)
+* Added Forgot password function, username: admin password:0000, update links, remove unnecessary buttons and links, added john's personal communities page, clean up most of the pages(281e360ea0ba229ce4cd7c1005c41ecaf03c06da)+(12ab17aa689c064ee7293c9355a25d96b2bcc701)
+*Added personas page user login as admin and select a persona to sign in to save time from sign up from each user for the prototyping (8ac5f3c8563d321a406f1408d94ee2ae83c2261e)
+*Added arial & peter's personalised page(643e06cec570613b574eff4f7c81800fa6cc623a)
+*Personalised peter brown updated url links, added more page for arial(1bc84c91b48a6f4b403c759bb7750e03e5ba3ad4)
+*Personalized persona-arial, updated links & content in profile, account setting, changing password, added its own communities(peter and arial)(fcc6400666dbd0b332e6632365fee6a0a7c1dfb8)
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
