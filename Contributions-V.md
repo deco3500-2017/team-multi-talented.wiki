@@ -26,9 +26,15 @@
 
 ### Next Sprint:
 
-## Chung Yu Pan (Vincent)
+## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
-
+Coding:
+* Based on new home page sign in page added and hardcoded user sign in (email: user01@gmail.com, password:0000)(64d0add19fb873d2e8cee15bebcdc8a6a50d3c16)
+* Changed background pic (80e6621381d6335ff37f3da1f81960d1f676c31b)
+* Added home page and personalized it for user01, fixed the nav bar, changed some section name (e.g. most populor -> recommended communities)(c691d1f07c3f9109a420717b5b97da6f13a2b393)
+* Changed user01home -> johnhome, added some drop downs, relink most of the links in the nav bar, made active for everypage so user know where they r right now, password changing function (just checking if new password and old are not the same and then will pop up changed successful)(3aea24079dba38cbdb4c367e879d9f3e0fdfc1c8)
+* Merge branch (faf91d39fe6d5c15a37a1f0ea7c4c48052799f32)
+* Fixed some bugs rearrange change password page (902c96b9ecd341e4bf4bdeb4722ff28ce3eeb7aa)
 
 ### Next Sprint:
 
