@@ -9,5 +9,5 @@
 * Our trello board was created and content (requirements) was added by Aisha and Liam. 
 * The team discussed technical aspects and requirements and Liam documented it in our wiki. 
 * We will be using HTML, CSS, JavaScript for front-end development and PHP and SQL for back-end development. 
-* As a team we realised that toughest challenge was creating content for users. Initially, we came up with three communities for the users to join and add channels to which were food, language and events*. 
+* As a team we realised that toughest challenge was creating content for users. Initially, we came up with three communities for the users to join and add channels to which were food, language and events. 
 * After discussing this issue with Lorna and tutors, we had decided to change those communities to be more user-specific - Institution, Insights and Events. 
