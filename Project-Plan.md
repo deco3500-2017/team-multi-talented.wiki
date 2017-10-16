@@ -1,0 +1,1 @@
+Our project plan is documented on Google Doc. It can be found [here](https://docs.google.com/document/d/1aOq1dahMikmKXKq4MkglajXtoEI-mrgAua0helXnHfU/edit?usp=sharing).
