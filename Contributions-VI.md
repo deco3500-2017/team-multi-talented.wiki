@@ -1,36 +1,29 @@
+# Sprint 5
+* This is our final sprint.
+* This sprint is focused on finalizing our prototype based on features (user requirements) and cleaning our prototype in terms of design, UI and UX and functionality. 
+* User testing will be done at the end of this week (22/10/2017). 
+
 ## Aisha 
 ### Individual Contributions This Sprint:
+* Made iterations based on feedback from user testing. 
+* Currently creating the 'About' page for additional promotional material for our exhibition. 
+* Will perform final user testing. 
 
-
-### Next Sprint:
 
 ## Velta
 ### Individual Contributions This Sprint:
 
 
-### Next Sprint:
 
 ## Liam
 ### Individual Contributions This Sprint:
 
 
-### Next Sprint:
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
 
 
-### Next Sprint:
-
-## Liam
-### Individual Contributions This Sprint:
-
-
-### Next Sprint:
-
-
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
 
-
-### Next Sprint:
