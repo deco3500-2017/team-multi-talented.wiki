@@ -23,7 +23,10 @@
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
-
+Coding:
+* To simulate mobile app fixed position of menu on bottom and fixed title on top(e402eccecc12a843994d7dfa124f05f1aa36a036)
+* Added 3 slide show in home page & dragable img gallery in my communities & replace the old image (from the internet) with pictures I took for this project(GC, UQ, Events & etc...) (6780463c5c510626647baee52406925a2ec57a5f)
+* Merge my own branch to master branch(51a9fc23bbb098b525df56ac3865f54e318ff410)
 
 ### Next Sprint:
 
