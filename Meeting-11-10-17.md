@@ -3,7 +3,7 @@
 * Aisha has created the communities page and reiterated the home page. Content for communities and channels in it has also been added. By this week, the chat feature in channels has to be implemented. 
 * Liam and Vincent will be working on the Register page.
 * They will also create '**login users**' - this is to show different simulations based on different user preferences/settings, such as the institution they have enrolled to and joined channels. 
-* The usage of **Trello** and creation of **documentatio*n* has been emphasized.
+* The usage of **Trello** and creation of **documentation** has been emphasized.
 * With the help of Lorna and Adam (tutor), a zone was created to host and publish our prototype.
 * Link to our prototype: [https://cultureconnect.uqcloud.net/](https://cultureconnect.uqcloud.net/)
 * This zone will also be used to host our 'About' page - to house our prototype and promotional material, as an addition to our conference poster. 
