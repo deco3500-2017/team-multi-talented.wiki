@@ -24,6 +24,11 @@
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
+Coding:
+* Added reset password page (e0441268d5ff72e2e68ff92a7567251a8dfc6796)
+* Hard coded sign in (dc904904588d0956a24ffe5107f479bdfe066954)
+** Username:cultureconnect@gmail.com password:0000
+* Added home page(ddee92fa06200ba73c379ea60d3ea52bc8c4fad0)
 
 
 ### Next Sprint:
