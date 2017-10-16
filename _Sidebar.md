@@ -13,7 +13,7 @@
 - [International Student Survey](International-Student-Survey)
 - [Low-Fidelity Prototype](Low-Fidelity-Prototype)
 - [Usability Testing and Findings](Usability-Testing-&-Findings)
-- [Contributions](Contributions-II)
+- [Contributions](Contributions)
 
 ### Decisions and Task Divisions 
 `18/09/2017 - 22/09/2017`
