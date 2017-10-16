@@ -10,10 +10,12 @@
 
 ## Velta
 ### Individual Contributions This Sprint:
-* Created the homepage for our prototype. 
-
+* Retrieved the template from [ThemeStarz: 'Locations'](https://themeforest.net/item/locations-multipurpose-directory-template/18536570?s_rank=5)
+* Modified the template based on project's needs
 
 ### Next Sprint:
+* Start poster design and other materials related to promotional matter
+* Brainstorm application flow and functionalities
 
 ## Liam
 ### Individual Contributions This Sprint:
