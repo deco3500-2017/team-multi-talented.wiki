@@ -2,12 +2,12 @@
 ### The Team 
 [Team Details](Team-Details)
 
-### Research
+### Sprint 1: Research
 `04/09/2017 - 10/09/2017`
 - [Information Seeking - International Students Research](International-students-information-seeking)
 
 
-### Requirements Gathering 
+### Sprint 2: Requirements Gathering 
 `11/09/2017 - 17/09/2017`
 - [User Demographic Survey](User-Demographic-Survey)
 - [International Student Survey](International-Student-Survey)
@@ -21,20 +21,20 @@
 - [Trello Board](Trello-Board)
 - [Contributions](Contributions-III)
 
-### Sprint 1 
+### Sprint 3
 `24/09/2017 - 01/10/2017`
 - [Meeting 27/09/17](Meeting-11-10-17)
 - [Progress](Progress)
 - [Contributions](Contributions-IV)
 
-### Sprint 2
+### Sprint 4
 `02/10/2017 - 15/10/2017`
 - [Meeting 11/10/2017](Meeting-11-10-17)
 - [Progress](Progress)
 - [Contributions](Contributions-V)
 - [User Testing](User-Testing)
 
-### Sprint 3 
+### Sprint 5
 `16/10/2017 - 27/10/2017`
 - [Meeting 18/10/2017](Meeting-18-10-17)
 - [Progress](Progress)
