@@ -1,6 +1,8 @@
 ***
 ### The Team 
-[Team Details](Team-Details)
+- [Team Details](Team-Details)
+- [Project Plan](Project-Plan)
+
 
 ### Sprint 1: Research
 `04/09/2017 - 10/09/2017`
