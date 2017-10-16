@@ -27,21 +27,18 @@
 ### Sprint 3
 `24/09/2017 - 01/10/2017`
 - [Meeting 27/09/17](Meeting-11-10-17)
-- [Progress](Progress)
-- [Contributions](Contributions-IV)
+- [Progress and Contributions](Contributions-IV)
 
 ### Sprint 4
 `02/10/2017 - 15/10/2017`
 - [Meeting 11/10/2017](Meeting-11-10-17)
-- [Progress](Progress)
-- [Contributions](Contributions-V)
+- [Progress and Contributions](Contributions-V)
 - [User Testing](User-Testing)
 
 ### Sprint 5
 `16/10/2017 - 27/10/2017`
 - [Meeting 18/10/2017](Meeting-18-10-17)
-- [Progress](Progress)
-- [Contributions](Contributions-VI)
+- [Progress and Contributions](Contributions-VI)
 - [User Testing](User-Testing-II)
 
 ### Promotional Materials
