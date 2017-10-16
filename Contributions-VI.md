@@ -22,7 +22,8 @@
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
-
+Coding:
+* Added Forgot password function, username: admin password:0000, update links, remove unnecessary buttons and links, added john's personal communities page, clean up most of the pages(281e360ea0ba229ce4cd7c1005c41ecaf03c06da)
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
