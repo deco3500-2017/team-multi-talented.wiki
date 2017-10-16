@@ -25,7 +25,7 @@
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
 * Performed an [International Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSe_wkJU3yBCVU6RcOI78Z2-x-xaX-D2iH4dlxyBgsaWaby2sQ/viewform).
-* Collect & summarizerecived data (https://github.com/deco3500-2017/team-multi-talented/wiki/International-Student-Survey)
+* Collect & summarize recived data (https://github.com/deco3500-2017/team-multi-talented/wiki/International-Student-Survey)
 
 ### Next Sprint:
 * Discuss with the team about findings based on the survey as aforementioned. 
