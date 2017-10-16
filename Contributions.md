@@ -24,7 +24,7 @@
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
-* Performed a [International Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSe_wkJU3yBCVU6RcOI78Z2-x-xaX-D2iH4dlxyBgsaWaby2sQ/viewform).
+* Performed an [International Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSe_wkJU3yBCVU6RcOI78Z2-x-xaX-D2iH4dlxyBgsaWaby2sQ/viewform).
 
 ### Next Sprint:
 * Discuss with the team about findings based on the survey as aforementioned. 
