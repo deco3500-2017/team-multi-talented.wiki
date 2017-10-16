@@ -6,7 +6,7 @@
 ## Aisha 
 ### Individual Contributions This Sprint:
 * Made iterations based on feedback from user testing. 
-* Currently creating the 'About' page for additional promotional material for our exhibition. 
+* Created ['About' page](https://cultureconnect.uqcloud.net/about.html) for additional promotional material for our exhibition. 
 * Will perform final user testing. 
 
 
