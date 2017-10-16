@@ -19,6 +19,7 @@
 `18/09/2017 - 22/09/2017`
 - [Technical Aspects and Requirements](Technical-Aspects-and-Requirements)
 - [Trello Board](Trello-Board)
+- [Meeting 20-09-17](Meeting-20-09-17)
 - [Contributions](Contributions-III)
 
 ### Sprint 3
