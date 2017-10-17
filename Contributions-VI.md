@@ -8,6 +8,8 @@
 * Made iterations based on feedback from user testing. 
 * Created ['About' page](https://cultureconnect.uqcloud.net/about.html) for additional promotional material for our exhibition. 
 * Will perform final user testing. 
+* Will change the website from private to public. 
+* Start on final documentation. 
 
 
 ## Velta
