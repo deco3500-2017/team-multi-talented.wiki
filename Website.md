@@ -1,0 +1,1 @@
+As an addition to our conference poster, we've created a second promotional material - a web page for our prototype. It can be viewed [here](https://cultureconnect.uqcloud.net/about.html).
