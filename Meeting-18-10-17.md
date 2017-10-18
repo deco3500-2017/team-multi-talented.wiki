@@ -13,3 +13,4 @@
   * Remove the header in the user's personalized channel. 
   * Remove 'Insights'. 
   * Implement 'Events' feature into communities. 
+  * Focus more on user interaction with our web app rather than functionalities (as recommended by our tutors).
