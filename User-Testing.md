@@ -3,7 +3,7 @@
 ## Testing Agenda
 The purpose of this session is to help us understand how users utilize our system, which in return enables us to create and perform solutions in designing our system with a higher user satisfaction. We aim to assess and collect feedback from users on the usability of CultureConnect's interface. This test was conducted with five users and follows the process of a typical scenario-based user test. Following the collecting and analyzing of the results of this test, we aim to improve our prototype design in terms of user experience (UX), satisfaction and usability. 
 
-The form of this prototype will be through our [website zone](cultureconnect.uqcloud.net). 
+The form of this prototype will be through our [website](https://cultureconnect.uqcloud.net). 
 
 Date: 15/10/2017
 
