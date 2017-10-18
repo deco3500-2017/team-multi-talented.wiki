@@ -30,6 +30,10 @@ Coding:
 * Added arial & peter's personalised page(643e06cec570613b574eff4f7c81800fa6cc623a)
 * Personalised peter brown updated url links, added more page for arial(1bc84c91b48a6f4b403c759bb7750e03e5ba3ad4)
 * Personalized persona-arial, updated links & content in profile, account setting, changing password, added its own communities(peter and arial)(fcc6400666dbd0b332e6632365fee6a0a7c1dfb8)
+* Updated arial's communities, added new event "all you can study"(667cdf75fba182fa4a0264ead46e67722b6b7c6e)
+* Updated communities page (logged in as arial)(df764dd7e828bece1de95af29ebf17413e872639)
+* Updated personas page -> whole div clickable for personas(bc99d1cfef59ed92d985ab27a6a6a29ccc3251ef)
+* Added dancing night event channel, added logo on three persona's nav bar(0f86218fdbe2c645f379bf5a2720c12efbd67786)
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
