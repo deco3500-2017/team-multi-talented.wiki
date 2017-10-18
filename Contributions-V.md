@@ -14,10 +14,14 @@
 
 ## Velta
 ### Individual Contributions This Sprint:
-
+* Retrieved initial landing page template and styling
+* Redesigned some sections in the homepage (card, hashtag and rating system)
+* Narrowing down additional functionalities on user's end
+* Rethink about user experience is general
 
 ### Next Sprint:
-* Create the conference poster for our prototype. 
+* Create promotional materials needed for the exhibition 
+* Start on video animation
 
 
 ## Liam
