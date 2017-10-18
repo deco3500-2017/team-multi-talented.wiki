@@ -14,7 +14,9 @@
 
 ## Velta
 ### Individual Contributions This Sprint:
-
+* Finishing poster and brochure/flyer as promotional material needed for the project
+* Create social media advertising on Facebook page and Instagram
+* Create short animation videos describing our prototype
 
 
 ## Liam
