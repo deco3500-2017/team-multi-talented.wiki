@@ -19,7 +19,9 @@
 
 ## Liam
 ### Individual Contributions This Sprint:
-
+* Started designing the user requirements for profile builder interaction. Documentation can be seen here
+* Determined the structure of the application and coined terminology for important tiers. e.g., communities and events.
+* 
 
 ### Next Sprint:
 
