@@ -39,4 +39,5 @@ Coding:
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
+* Creating a page for user to submit new event.(submitevent.html)
 
