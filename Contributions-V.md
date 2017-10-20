@@ -45,6 +45,8 @@ Coding:
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
-
+* Processing a research about international students interaction behavior with social media.(International-students-interaction-behavior-with-social-media)
 
 ### Next Sprint:
+* Complete the research and reflect on website provded event content.
+* Create more web pages.
