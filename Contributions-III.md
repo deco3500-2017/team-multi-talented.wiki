@@ -40,3 +40,5 @@ Created the team's [Trello Board](trello.com/b/CeRxugZ5/deco3500-culture-connect
 
 
 ### Next Sprint:
+* Design presenting content for user based on the research  
+* More further related research
