@@ -24,7 +24,7 @@
 * Finalised design features of Profile Builder.
 * Developed working profile builder modal form.
 * Integrated profile builder with persona-specific content. Re-organised information based on user input!
-
+* Bug Checking and testing functional requirements
 
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
