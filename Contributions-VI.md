@@ -21,7 +21,9 @@
 
 ## Liam
 ### Individual Contributions This Sprint:
-
+* Finalised design features of Profile Builder.
+* Developed working profile builder modal form.
+* Integrated profile builder with persona-specific content. Re-organised information based on user input!
 
 
 ## Chung Yu Pan (Vinson)
