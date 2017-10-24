@@ -27,7 +27,8 @@
 ## Liam
 ### Individual Contributions This Sprint:
 * Style changes to login functionality.
-* Captained a re-structure for navigational elements of web application. 
+* Captained a re-structure for navigational elements of web application. [read it here] 
+(https://github.com/deco3500-2017/team-multi-talented/wiki/Application-Structure)
 * Paper Prototyping for Profile Builder
 * User Testing using Paper Prototype.
 
