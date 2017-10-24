@@ -26,7 +26,8 @@
 
 ## Liam
 ### Individual Contributions This Sprint:
-
+* Style changes to login functionality.
+* 
 
 ### Next Sprint:
 
