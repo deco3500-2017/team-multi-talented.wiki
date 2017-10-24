@@ -18,11 +18,11 @@
 * Performed a [User Demographic Survey](https://docs.google.com/forms/d/e/1FAIpQLSen4VSJscmZ8EZyeQHY64vUtT7J_SXMbgLg6WdUEZShyySxdg/viewform?usp=send_form). 
 * Determined the requirements associated with user demographics. Important for balancing specificity and relation with unanimous design features, in particular, navigation.
 * The raw data and results can be found [here](https://github.com/deco3500-2017/team-multi-talented/wiki/User-Demographic-Survey).
-
-### Next Sprint:
 * Discuss with the team about findings based on the survey as aforementioned and come up with technical aspects and requirements. 
 * Discuss with Vincent about developing a login process whilst incorporating some level of simulation for showcase purposes.
 
+### Next Sprint:
+* 
 
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
