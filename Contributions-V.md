@@ -28,7 +28,8 @@
 ### Individual Contributions This Sprint:
 * Style changes to login functionality.
 * Captained a re-structure for navigational elements of web application. 
-* Began designing foundations for Profile Builder
+* Paper Prototyping for Profile Builder
+* User Testing using Paper Prototype.
 
 ### Next Sprint:
 * Develop Profile Builder
