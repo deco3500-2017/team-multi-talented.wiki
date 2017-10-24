@@ -19,7 +19,7 @@
 
 ## Liam
 ### Individual Contributions This Sprint:
-* Determine tiered structure of site navigation. Illustrated the CultureConnect SiteMap.
+* Determined tiered structure of site navigation. Illustrated the CultureConnect SiteMap.
 * Determined functional requirements. Coined terminology of important structural elements.
 
 ### Next Sprint:
