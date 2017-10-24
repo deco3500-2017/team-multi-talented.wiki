@@ -18,9 +18,13 @@
 ### Individual Contributions This Sprint:
 * Created [Technical Aspects and Requirements](https://github.com/deco3500-2017/team-multi-talented/wiki/Technical-Aspects-and-Requirements).
 * Worked with Aisha in inserting contents in the [Trello Board](trello.com/b/CeRxugZ5/deco3500-culture-connect)
-
+* Assisted Vincent with the design of registration page and its functionality.
+* Significant role in team discussion and determining effective changes to enhance interaction between the user and the system for the final showcase!
+* Started design plan for Profile Builder feature: dynamic content re-organisation tool!
 
 ### Next Sprint:
+* Profile Builder Design Cont...
+* Profile Builder Development
 
 ## Chung Yu Pan (Vincent)
 ### Individual Contributions This Sprint:
