@@ -27,9 +27,12 @@
 ## Liam
 ### Individual Contributions This Sprint:
 * Style changes to login functionality.
-* 
+* Captained a re-structure for navigational elements of web application. 
+* Began designing foundations for Profile Builder
 
 ### Next Sprint:
+* Develop Profile Builder
+* Run User Testing on Profile Builder and its integrated components.
 
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
