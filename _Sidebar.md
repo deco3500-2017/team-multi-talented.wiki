@@ -44,4 +44,4 @@
 ### Promotional Materials
 - [Poster](Poster)
 - [Website](Website) 
-- [Kickstarter Vide](Video)
+- [Kickstarter Video](Video)
