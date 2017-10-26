@@ -1,7 +1,7 @@
 # Sprint 5
 * This is our final sprint.
 * This sprint is focused on finalizing our prototype based on features (user requirements) and cleaning our prototype in terms of design, UI, UX and functionality. 
-* User testing will be done at the end of this week (22/10/2017). 
+* The prototype is estimated to be ready a day before the exhibition (24/10/2017). 
 
 ## Aisha 
 ### Individual Contributions This Sprint:
