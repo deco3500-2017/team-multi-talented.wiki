@@ -1,0 +1,1 @@
+Click [here](https://www.youtube.com/watch?v=HjsKHO4m4hY&feature=youtu.b) to watch our kickstarter video.
