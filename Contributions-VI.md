@@ -42,7 +42,8 @@ Coding:
 * Updated communities page (logged in as arial)(df764dd7e828bece1de95af29ebf17413e872639)
 * Updated personas page -> whole div clickable for personas(bc99d1cfef59ed92d985ab27a6a6a29ccc3251ef)
 * Added dancing night event channel, added logo on three persona's nav bar(0f86218fdbe2c645f379bf5a2720c12efbd67786)
-
+* Fixed bugs in first layer of adding and deleting channel in my list (3a26460e2c37e01373b99917d40a2f082ecd22ea)
+* Arial bug fixed, completed add/delete channel function (fd0476f2eab509ac3ea020607850da19a09b661b)
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
 * Creating a page for user to submit new event.(submitevent.html)
