@@ -40,6 +40,7 @@
 `16/10/2017 - 27/10/2017`
 - [Meeting 18/10/2017](Meeting-18-10-17)
 - [Progress and Contributions](Contributions-VI)
+- [Profile Builder](Profile-Builder)
 
 ### Promotional Materials
 - [Poster](Poster)
