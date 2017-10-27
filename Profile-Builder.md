@@ -1,4 +1,4 @@
-# Profile Builder
+# Profile Builder with Testing Results
 _The profile builder is a dynamic form used to collect personalised data from users and enhance the users experience with CultureConnect. The feature takes inputted information and edits content displayed to the user based on the responses they provide. Majority of responses are in the form of buttons, each button triggers different functionality whilst text input fields allow for text injection using JQuery._
 
 1 of 3 ideas brainstormed as potential enhancements to user interaction.
