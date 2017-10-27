@@ -39,6 +39,9 @@ Coding:
 
 ## Haoxuan Yang	
 ### Individual Contributions This Sprint:
-
+* Little fixing with website 'scroll up' button to let it work.
+* Based on current requirement, confirm the following topic of research related to user's behaviour with social media.
 
 ### Next Sprint:
+* Complete the research.
+* Assist with development of website content.
