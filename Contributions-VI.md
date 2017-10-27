@@ -28,6 +28,8 @@
 * Solved Version Control merge conflicts in `master` branch.
 * Final User testing before showcase!
 
+* ![Profile Builder WIKI](https://github.com/deco3500-2017/team-multi-talented/wiki/Profile-Builder)
+
 ## Chung Yu Pan (Vinson)
 ### Individual Contributions This Sprint:
 Coding:
