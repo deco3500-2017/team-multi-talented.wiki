@@ -2,6 +2,7 @@
 ### The Team 
 - [Team Details](Team-Details)
 - [Project Plan](Project-Plan)
+- [Application Structure](Application-Structure)
 
 
 ### Sprint 1: Research
